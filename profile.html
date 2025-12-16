@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>🅰️hemd gamal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:radial-gradient(circle,#1a0000,#000);
+  color:#fff;
+}
+
+.container{
+  width:95%;
+  max-width:1200px;
+  margin:40px auto;
+  background:rgba(20,20,20,.92);
+  border-radius:35px;
+  padding:40px 55px;
+  box-shadow:0 0 120px rgba(255,0,0,.45);
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:24px;
+}
+
+.navbar ul{
+  list-style:none;
+  display:flex;
+  gap:30px;
+}
+
+.navbar li{
+  color:#aaa;
+  cursor:pointer;
+  position:relative;
+}
+
+.navbar a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.navbar li::after{
+  content:"";
+  width:0;
+  height:2px;
+  background:#ff2a2a;
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  transition:.4s;
+}
+
+.navbar li:hover::after{
+  width:100%;
+}
+
+.navbar li:hover{
+  color:#ff2a2a;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:70px;
+}
+
+.hero-text{
+  width:50%;
+}
+
+.hero-text h1{
+  font-size:52px;
+}
+
+.hero-text h2{
+  font-size:28px;
+  margin:10px 0;
+}
+
+.hero-text h2 span{
+  color:#ff2a2a;
+  border-right:3px solid #ff2a2a;
+  padding-right:5px;
+}
+
+.hero-text p{
+  color:#aaa;
+  margin:25px 0;
+  max-width:480px;
+  line-height:1.7;
+}
+
+.buttons{
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+.btn{
+  padding:14px 34px;
+  background:linear-gradient(135deg,#ff2a2a,#b80000);
+  color:#fff;
+  border-radius:35px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.social i{
+  color:#ff2a2a;
+  border:1px solid #ff2a2a;
+  padding:11px;
+  border-radius:50%;
+  margin-right:8px;
+}
+
+/* IMAGE */
+.hero-img{
+  position:relative;
+  width:340px;
+  height:340px;
+}
+
+.hero-img img{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  z-index:2;
+  position:relative;
+}
+
+.circle{
+  position:absolute;
+  inset:0;
+  border:4px solid #ff2a2a;
+  border-radius:50%;
+  animation:rotate 10s linear infinite;
+}
+
+@keyframes rotate{
+  from{transform:rotate(0)}
+  to{transform:rotate(360deg)}
+}
+
+/* FOOTER */
+.footer{
+  margin-top:100px;
+  padding:40px 20px;
+  background:linear-gradient(135deg,#120000,#000);
+  border-radius:25px 25px 0 0;
+  text-align:center;
+}
+
+.footer h2{
+  margin-bottom:5px;
+}
+
+.footer p{
+  color:#ff2a2a;
+  margin-bottom:25px;
+}
+
+.footer-contact{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-bottom:25px;
+  flex-wrap:wrap;
+}
+
+.footer-contact div{
+  display:flex;
+  gap:10px;
+  color:#ddd;
+}
+
+.footer i{
+  color:#ff2a2a;
+}
+
+.copy{
+  color:#777;
+  font-size:14px;
+}
+
+@media(max-width:900px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+  .hero-text{
+    width:100%;
+  }
+  .hero-img{
+    margin-top:40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">🅰️hemd gamal</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Portfolio</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Ahemd gamal</h1>
+    <h2>I'm a <span id="text"></span></h2>
+    <p>
+      Blogger & Frontend Developer creating modern and elegant websites.
+    </p>
+
+    <div class="buttons">
+      <a href="#" class="btn">Download CV</a>
+      <div class="social">
+        <i class="fab fa-github"></i>
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <span class="circle"></span>
+    <img src="profile.jpg">
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <h2>🅰️hemd gamal</h2>
+  <p>Blogger & Frontend Developer</p>
+
+  <div class="footer-contact">
+    <div>
+      <i class="fas fa-envelope"></i>
+      <span>ahemdgamal95@gmail.com</span>
+    </div>
+    <div>
+      <i class="fas fa-phone"></i>
+      <span>01554547362</span>
+    </div>
+  </div>
+
+  <span class="copy">
+    © 2026 Ahemd Gamal
+  </span>
+</footer>
+
+</div>
+
+<script>
+const text=document.getElementById("text");
+const words=["Blogger","Frontend Developer","Web Designer"];
+let i=0,j=0,del=false;
+
+function type(){
+  text.textContent=words[i].substring(0,j);
+  if(!del && j<words[i].length) j++;
+  else if(del && j>0) j--;
+  else{
+    del=!del;
+    if(!del) i=(i+1)%words.length;
+  }
+  setTimeout(type,del?60:120);
+}
+type();
+</script>
+
+</body>
+</html>
